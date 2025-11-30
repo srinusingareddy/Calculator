@@ -1,0 +1,90 @@
+/* Main Container */
+.calc-container {
+  width: 330px;
+  margin: 50px auto;
+  padding: 20px;
+  background: linear-gradient(145deg, #1e1e1e, #2c2c2c);
+  border-radius: 20px;
+  box-shadow: 5px 5px 20px #141414, -5px -5px 20px #353535;
+  justify-content: center;
+  align-items: center;
+  margin-left: 500px;
+
+
+}
+
+/* Display Screen */
+.calc-display {
+  width: 100%;
+  height: 70px;
+  background: #000;
+  color: #00ff88;
+  font-size: 32px;
+  text-align: right;
+  padding: 15px;
+  box-sizing: border-box;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  font-family: "Roboto Mono", monospace;
+  overflow: hidden;
+}
+
+/* Each Button Row */
+.row {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+/* Buttons */
+.btn {
+  flex: 1;
+  padding: 18px;
+  background: #3a3a3a;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 22px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.2s ease-in-out;
+  box-shadow: 3px 3px 10px #1a1a1a;
+}
+
+.btn:hover {
+  background: #505050;
+  transform: scale(1.04);
+}
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+/* Operator Buttons */
+.btn.op {
+  background: #0057ff;
+}
+
+.btn.op:hover {
+  background: #2a75ff;
+}
+
+/* AC Button */
+.btn.ac {
+  background: #d93636;
+  color: #fff;
+}
+
+.btn.ac:hover {
+  background: #ff4949;
+}
+
+/* Equal Button */
+.btn.eq {
+  background: #00c853;
+  color: #fff;
+}
+
+.btn.eq:hover {
+  background: #00e676;
+}
